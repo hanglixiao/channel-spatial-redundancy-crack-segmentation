@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+.idea/
+.vscode/
+output/
+output_*/
+data/*/
+!data/README.md
